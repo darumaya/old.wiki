@@ -1,6 +1,12 @@
 ```sh
 $ sudo gem install bundler
 $ vi Gemfile
+```
+```
+source 'https://rubygems.org'
+gem 'github-pages'
+```
+```sh
 $ bundle install
 ...
 Building nokogiri using packaged libraries.
