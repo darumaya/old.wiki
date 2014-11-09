@@ -1,7 +1,36 @@
+## 1. 事前準備
+
+### 1.1. XcodeをMac App Storeからインストールする。
+
+http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12
+
+### 1.2. Appleの提供するJavaをインストールする。
+
+http://support.apple.com/ja-jp/HT5559
+
+### 1.3. Homebrewをインストールする。
+
+インストール方法は、公式サイト http://brew.sh/index_ja.html#install を参照。    
+ターミナルは、Launchpad→その他に入っています。    
+または、control+spaceでSpotlight検索を開き、「ter」とタイプすると表示されます。覚えておくと便利です。
+
+### 1.4. GitHub for Macをインストールする。
+
+https://mac.github.com/
+
+### 1.5. Rubyの最新版のインストールが必要かも。
+
+## 2. ローカルでサイトをビルドするためのツール群をインストールする。
+
+### 2.1. Gemfileを作成する。
+
 ```sh
 $ sudo gem install bundler
 $ vi Gemfile
 ```
+
+`i`で挿入モードに入り、以下を入力。escで抜ける。
+
 ```
 source 'https://rubygems.org'
 gem 'github-pages'
