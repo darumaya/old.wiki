@@ -34,6 +34,32 @@ $ gcc
 
 http://nodejs.org/ からインストール。
 
+### 1.7. ImageMagickのインストール
+
+```sh
+$ brew install imagemagick
+```
+```sh
+Error: The `brew link` step did not complete successfully
+The formula built, but is not symlinked into /usr/local
+Could not symlink share/man/man5/png.5
+/usr/local/share/man/man5 is not writable.
+
+You can try again using:
+  brew link libpng
+```
+的なエラーが出たら、
+```
+$ sudo chmod 775 /usr/loca/share/man/man5
+$ brew link libpng
+```
+それでもダメなら
+```
+$ sudo chown ****:admin /usr/loca/share/man/man5
+$ brew link libpng
+```
+をやりまくる。(***はMacのユーザ名)
+
 ## 2. GitHubから、Webサイトをダウンロードする。
 
 ### 2.1. ディレクトリを作成する。
@@ -55,7 +81,7 @@ https://github.com/darumaya/darumaya.github.io にアクセスし、Clone in Des
 
 Clone As: には darumaya.github.io と入力する。
 
-## 3. ローカルでサイトをビルドするためのツール"Jekyll"等をインストールする。
+## 3. github-pages (≒Jekyll) のインストール
 
 ### 3.1. Gemfileを作成する。
 
@@ -116,3 +142,16 @@ See html-pipeline README.md for more details.
 https://github.com/jch/html-pipeline#dependencies
 -------------------------------------------------
 ```
+
+4. その他のツールのインストール
+
+```
+$ npm install -g grunt-cli
+$ npm install -g less
+```
+
+```
+$ cd ~/GitHub/darumaya/darumaya.github.io
+$ npm install
+```
+
