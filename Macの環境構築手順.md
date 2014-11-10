@@ -6,7 +6,7 @@ http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12
 
 ### 1.2. Appleの提供するJavaをインストールする。
 
-http://support.apple.com/ja-jp/HT5559
+http://support.apple.com/kb/DL1572
 
 ### 1.3. Homebrewをインストールする。
 
@@ -25,6 +25,10 @@ https://mac.github.com/
 $ xcode-select --install
 ```
 インストールを確認するダイアログが出たら、"Install"を選択する。
+```sh
+$ gcc
+```
+利用規約に同意する。
 
 ### 1.6. Node.jsのインストール
 
@@ -55,29 +59,25 @@ Clone As: には darumaya.github.io と入力する。
 
 ### 3.1. Gemfileを作成する。
 
+Gemfileを作成する。
 ```sh
 $ cd ~/GitHub/darumaya/darumaya.github.io
 $ sudo gem install bundler
 $ vi Gemfile
 ```
-
 `i`で編集モードに入る。以下を入力。
-
 ```
 source 'https://rubygems.org'
 gem 'github-pages'
 ```
-
 escでコマンドモードに入る。`:wq`と入力し、保存( **W** rite)して終了( **Q** uit)する。
 
-github-pagesのインストールを開始する。
+### 3.2. github-pagesをインストールする。
 
 ```sh
 $ bundle install
 ```
-
 途中で以下のエラーメッセージが表示されて止まることがある。
-
 ```sh
 Building nokogiri using packaged libraries.
 
@@ -89,9 +89,7 @@ Building nokogiri using packaged libraries.
 libiconv is missing.  please visit http://nokogiri.org/tutorials/installing_nokogiri.html for help with installing dependencies.
 -----
 ```
-
-brewでlibiconvを手動インストールする。
-
+その場合は、brewでlibiconvを手動インストールする。
 ```
 $ brew tap homebrew/dupes
 $ brew install libiconv
@@ -100,18 +98,14 @@ $ sudo chmod 775 /usr/local/lib/pkgconfig/
 $ brew link --force libiconv
 Linking /usr/local/Cellar/libiconv/1.14... 16 symlinks created
 ```
-
-gemでnokogiriを手動インストールする。
-
+さらに、gemでnokogiriを手動インストールする。
 ```
 $ sudo gem install nokogiri -- --use-system-libraries=true --with-xml2-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxml2 --with-xslt-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxslt
 Building native extensions with: '--use-system-libraries=true --with-xml2-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxml2 --with-xslt-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxslt'
 ...
 1 gem installed
 ```
-
-github-pagesのインストールをやり直す。
-
+そして、github-pagesのインストールをやり直す。
 ```
 $ bundle install
 ...
