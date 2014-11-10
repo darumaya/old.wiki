@@ -92,7 +92,7 @@ $ sudo gem install bundler
 $ vi Gemfile
 ```
 `i`で編集モードに入る。以下を入力。
-```
+```sh
 source 'https://rubygems.org'
 gem 'github-pages'
 ```
@@ -116,7 +116,7 @@ libiconv is missing.  please visit http://nokogiri.org/tutorials/installing_noko
 -----
 ```
 その場合は、brewでlibiconvを手動インストールする。
-```
+```sh
 $ brew tap homebrew/dupes
 $ brew install libiconv
 $ sudo chmod 775 /usr/local/share/man/man3
@@ -125,14 +125,14 @@ $ brew link --force libiconv
 Linking /usr/local/Cellar/libiconv/1.14... 16 symlinks created
 ```
 さらに、gemでnokogiriを手動インストールする。
-```
+```sh
 $ sudo gem install nokogiri -- --use-system-libraries=true --with-xml2-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxml2 --with-xslt-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxslt
 Building native extensions with: '--use-system-libraries=true --with-xml2-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxml2 --with-xslt-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxslt'
 ...
 1 gem installed
 ```
 そして、github-pagesのインストールをやり直す。
-```
+```sh
 $ bundle install
 ...
 -------------------------------------------------
@@ -143,15 +143,27 @@ https://github.com/jch/html-pipeline#dependencies
 -------------------------------------------------
 ```
 
-4. その他のツールのインストール
+## 4. その他のツールのインストール
 
-```
-$ npm install -g grunt-cli
-$ npm install -g less
+### 4.1. lessのインストール
+
+lessは、CSS(スタイルシート)をベースにした、より効率的な記法のこと。
+lessをcssに変換するための、同名のlessというソフトをインストールする。
+```sh
+$ sudo npm install -g less
 ```
 
+### 4.2. Gruntのインストール。
+
+Gruntは、ファイルの更新を見はり、lessをCSSにコンパイルしたり、jpegを縮小したり、CSSやJavaScriptを圧縮したりするツール。
 ```
+$ sudo npm install -g grunt-cli
+```
+
+### 4.3. その他のツールのインストール
+
+`package.json`というファイルに、必要なファイルが記されている。それらのファイルをインストールする。
+```sh
 $ cd ~/GitHub/darumaya/darumaya.github.io
 $ npm install
 ```
-
