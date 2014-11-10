@@ -49,12 +49,12 @@ You can try again using:
   brew link libpng
 ```
 的なエラーが出たら、
-```
+```sh
 $ sudo chmod 775 /usr/loca/share/man/man5
 $ brew link libpng
 ```
 それでもダメなら
-```
+```sh
 $ sudo chown ****:admin /usr/loca/share/man/man5
 $ brew link libpng
 ```
