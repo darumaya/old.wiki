@@ -26,7 +26,9 @@ $ xcode-select --install
 ```
 インストールを確認するダイアログが出たら、"Install"を選択する。
 
-### 1.6. Rubyの最新版のインストールが必要かも。
+### 1.6. Node.jsのインストール
+
+http://nodejs.org/ からインストール。
 
 ## 2. GitHubから、Webサイトをダウンロードする。
 
