@@ -81,7 +81,7 @@ https://github.com/darumaya/darumaya.github.io にアクセスし、Clone in Des
 
 Clone As: には darumaya.github.io と入力する。
 
-## 3. github-pages (≒Jekyll) のインストール
+## 3. github-pages (∋ Jekyll) のインストール
 
 ### 3.1. Gemfileを作成する。
 
