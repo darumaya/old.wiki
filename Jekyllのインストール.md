@@ -18,7 +18,15 @@ http://support.apple.com/ja-jp/HT5559
 
 https://mac.github.com/
 
-### 1.5. Rubyの最新版のインストールが必要かも。
+### 1.5. Xcode Command Linee Toolsをインストールする。
+
+ターミナルで以下のコマンドを実行する。
+```sh
+$ xcode-select --install
+```
+インストールを確認するダイアログが出たら、"Install"を選択する。
+
+### 1.6. Rubyの最新版のインストールが必要かも。
 
 ## 2. ローカルでサイトをビルドするためのツール群をインストールする。
 
