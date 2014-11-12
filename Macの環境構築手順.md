@@ -34,31 +34,11 @@ $ gcc
 
 http://nodejs.org/ からインストール。
 
-### 1.7. ImageMagickのインストール
+### 1.7. GraphicsMagickのインストール
 
 ```sh
-$ brew install imagemagick
+$ brew install GraphicsMagick
 ```
-```sh
-Error: The `brew link` step did not complete successfully
-The formula built, but is not symlinked into /usr/local
-Could not symlink share/man/man5/png.5
-/usr/local/share/man/man5 is not writable.
-
-You can try again using:
-  brew link libpng
-```
-的なエラーが出たら、
-```sh
-$ sudo chmod 775 /usr/loca/share/man/man5
-$ brew link libpng
-```
-それでもダメなら
-```sh
-$ sudo chown ****:admin /usr/loca/share/man/man5
-$ brew link libpng
-```
-をやりまくる。(***はMacのユーザ名)
 
 ## 2. GitHubから、Webサイトをダウンロードする。
 
