@@ -68,45 +68,6 @@ $ sudo gem install bundler
 ```sh
 $ bundle install
 ```
-途中で以下のエラーメッセージが表示されて止まることがある。
-```sh
-Building nokogiri using packaged libraries.
-
-Gem::Installer::ExtensionBuildError: ERROR: Failed to build gem native extension.
-
-    /System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/bin/ruby extconf.rb 
-Building nokogiri using packaged libraries.
------
-libiconv is missing.  please visit http://nokogiri.org/tutorials/installing_nokogiri.html for help with installing dependencies.
------
-```
-その場合は、brewでlibiconvを手動インストールする。
-```sh
-$ brew tap homebrew/dupes
-$ brew install libiconv
-$ sudo chmod 775 /usr/local/share/man/man3
-$ sudo chmod 775 /usr/local/lib/pkgconfig/
-$ brew link --force libiconv
-Linking /usr/local/Cellar/libiconv/1.14... 16 symlinks created
-```
-さらに、gemでnokogiriを手動インストールする。
-```sh
-$ sudo gem install nokogiri -- --use-system-libraries=true --with-xml2-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxml2 --with-xslt-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxslt
-Building native extensions with: '--use-system-libraries=true --with-xml2-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxml2 --with-xslt-include=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.10.sdk/usr/include/libxslt'
-...
-1 gem installed
-```
-そして、github-pagesのインストールをやり直す。
-```sh
-$ bundle install
-...
--------------------------------------------------
-Thank you for installing html-pipeline!
-You must bundle Filter gem dependencies.
-See html-pipeline README.md for more details.
-https://github.com/jch/html-pipeline#dependencies
--------------------------------------------------
-```
 
 ## 4. その他のツールのインストール
 
