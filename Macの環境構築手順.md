@@ -1,8 +1,18 @@
 ## 1. 事前準備
 
-### 1.1. XcodeをMac App Storeからインストールする。
+### 1.5. Xcode Command Linee Toolsをインストールする。
 
-http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12
+ターミナルで以下のコマンドを実行する。
+```sh
+$ gcc
+```
+インストールを確認するダイアログが出たら、"Install"を選択する。
+
+もう一度以下のコマンドを実行する。
+```sh
+$ gcc
+```
+利用規約に同意する。
 
 ### 1.2. Appleの提供するJavaをインストールする。
 
@@ -18,19 +28,7 @@ http://support.apple.com/kb/DL1572
 
 https://mac.github.com/
 
-### 1.5. Xcode Command Linee Toolsをインストールする。
-
-ターミナルで以下のコマンドを実行する。
-```sh
-$ xcode-select --install
-```
-インストールを確認するダイアログが出たら、"Install"を選択する。
-```sh
-$ gcc
-```
-利用規約に同意する。
-
-### 1.6. Node.jsのインストール
+### 1.5. Node.jsのインストール
 
 http://nodejs.org/ からインストール。
 
