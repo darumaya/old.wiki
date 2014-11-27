@@ -60,7 +60,7 @@ Clone As: には darumaya.github.io と入力する。
 ### 3.1. Bundlerをインストールする。
 
 ```sh
-$ gem install bundler
+$ sudo gem install bundler
 ```
 
 ### 3.2. github-pagesをインストールする。
