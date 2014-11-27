@@ -1,6 +1,6 @@
 ## 1. 事前準備
 
-### 1.5. Xcode Command Linee Toolsをインストールする。
+### 1.1. Xcode Command Linee Toolsをインストールする。
 
 ターミナルで以下のコマンドを実行する。
 ```sh
