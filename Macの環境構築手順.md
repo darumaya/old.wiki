@@ -91,5 +91,5 @@ $ sudo npm install -g grunt-cli
 `package.json`というファイルに、必要なファイルが記されている。それらのファイルをインストールする。
 ```sh
 $ cd ~/GitHub/darumaya/darumaya.github.io
-$ npm install
+$ sudo npm install
 ```
