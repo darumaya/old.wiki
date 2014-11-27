@@ -57,22 +57,7 @@ Clone As: には darumaya.github.io と入力する。
 
 ## 3. github-pages (∋ Jekyll) のインストール
 
-### 3.1. Gemfileを作成する。
-
-Gemfileを作成する。
-```sh
-$ cd ~/GitHub/darumaya/darumaya.github.io
-$ sudo gem install bundler
-$ vi Gemfile
-```
-`i`で編集モードに入る。以下を入力。
-```sh
-source 'https://rubygems.org'
-gem 'github-pages'
-```
-escでコマンドモードに入る。`:wq`と入力し、保存( **W** rite)して終了( **Q** uit)する。
-
-### 3.2. github-pagesをインストールする。
+### 3.1. github-pagesをインストールする。
 
 ```sh
 $ bundle install
