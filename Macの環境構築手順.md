@@ -57,7 +57,13 @@ Clone As: には darumaya.github.io と入力する。
 
 ## 3. github-pages (∋ Jekyll) のインストール
 
-### 3.1. github-pagesをインストールする。
+### 3.1. Bundlerをインストールする。
+
+```sh
+$ gem install bundler
+```
+
+### 3.2. github-pagesをインストールする。
 
 ```sh
 $ bundle install
