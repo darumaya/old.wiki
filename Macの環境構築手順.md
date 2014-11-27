@@ -32,11 +32,13 @@ https://mac.github.com/
 
 http://nodejs.org/ からインストール。
 
-### 1.7. GraphicsMagickのインストール
+### 1.6. GraphicsMagickのインストール
 
 ```sh
 $ brew install GraphicsMagick
 ```
+
+### 1.7. WebStormのインストール
 
 ## 2. GitHubから、Webサイトをダウンロードする。
 
