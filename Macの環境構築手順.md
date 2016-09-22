@@ -1,35 +1,61 @@
-## 1. 事前準備
+## 前提
+
+- macOSをクリーンインストールする。
+
+## 1. Mac全体の観光構築
 
 ### 1.1. Xcode Command Line Toolsをインストールする。
 
-- Mac App StoreでXcodeをインストールする。
-- https://developer.apple.com/downloads/ で`command line`で検索し、Xcodeに合ったバージョンのXcode Command Line Toolsをインストールする。
+- ターミナル(Launchpad→その他)を起動し、Gitコマンドを実行する。
+```
+$ git
+```
+- Xcode Command Line Toolsをインストールするかどうか確認されるので、インストールする。
 
 ### 1.2. Appleの提供するJavaをインストールする。
 
-http://support.apple.com/kb/DL1572
+- http://support.apple.com/kb/DL1572
 
 ### 1.3. Homebrewをインストールする。
 
-インストール方法は、公式サイト http://brew.sh/index_ja.html#install を参照。    
-ターミナルは、Launchpad→その他に入っています。    
-または、control+spaceでSpotlight検索を開き、「ter」とタイプすると表示されます。覚えておくと便利です。
+- インストール方法は、公式サイト http://brew.sh/index_ja.html#install を参照。
 
-### 1.4. GitHub Desktopをインストールする。
-
-https://desktop.github.com
-
-### 1.5. Node.jsのインストール
-
-http://nodejs.org/ からインストール。
-
-### 1.6. GraphicsMagickのインストール
+### 1.4. GraphicsMagickのインストール
 
 ```sh
 $ brew install GraphicsMagick
 ```
 
-### 1.7. WebStormのインストール
+### 1.5. GitHub Desktopをインストールする。
+
+- https://desktop.github.com
+
+### 1.6. Node.jsのインストール
+
+- http://nodejs.org/ からインストール。
+
+### 1.7. lessのインストール
+
+- lessは、CSS(スタイルシート)をベースにした、より効率的な記法のこと。
+- lessをcssに変換するための、同名のlessというソフトをインストールする。
+```sh
+$ sudo npm install -g less
+```
+
+### 1.8. Gruntのインストール。
+
+- Gruntは、ファイルの更新を見張り、lessをCSSにコンパイルしたり、jpegを縮小したり、CSSやJavaScriptを圧縮したりするツール。
+```
+$ sudo npm install -g grunt-cli
+```
+
+### 1.9. Bundlerをインストールする。
+
+```sh
+$ sudo gem install bundler
+```
+
+### 1.10. WebStormのインストール
 
 https://www.jetbrains.com/webstorm/
 
@@ -54,41 +80,18 @@ https://github.com/darumaya/darumaya.github.io にアクセスし、Clone in Des
 
 Clone As: には darumaya.github.io と入力する。
 
-## 3. github-pages (∋ Jekyll) のインストール
+## 3. レポジトリの環境構築
 
-### 3.1. Bundlerをインストールする。
-
-```sh
-$ sudo gem install bundler
-```
-
-### 3.2. github-pagesをインストールする。
+### 3.1. github-pagesをインストールする。
 
 ```sh
+$ cd darumaya.github.io
 $ bundle install
 ```
 
-## 4. その他のツールのインストール
+### 3.2. npm系のツールのインストール
 
-### 4.1. lessのインストール
-
-lessは、CSS(スタイルシート)をベースにした、より効率的な記法のこと。
-lessをcssに変換するための、同名のlessというソフトをインストールする。
+- `package.json`というファイルに、必要なツールが記されている。それらのファイルを一括でインストールする。
 ```sh
-$ sudo npm install -g less
-```
-
-### 4.2. Gruntのインストール。
-
-Gruntは、ファイルの更新を見はり、lessをCSSにコンパイルしたり、jpegを縮小したり、CSSやJavaScriptを圧縮したりするツール。
-```
-$ sudo npm install -g grunt-cli
-```
-
-### 4.3. その他のツールのインストール
-
-`package.json`というファイルに、必要なファイルが記されている。それらのファイルをインストールする。
-```sh
-$ cd ~/GitHub/darumaya/darumaya.github.io
-$ sudo npm install
+$ npm install
 ```
