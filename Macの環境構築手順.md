@@ -82,7 +82,9 @@ Clone As: には darumaya.github.io と入力する。
 
 ## 3. レポジトリの環境構築
 
-### 3.1. github-pagesをインストールする。
+### 3.1. Bundler系のツールをインストールする。
+
+- `Gemfile.lock`というファイルに (初回は`Gemfile`というファイルに) 、GitHub Pagesをローカルで実行するのに必要なツールが記されている。それらのファイルを一括でインストールする。
 
 ```sh
 $ cd darumaya.github.io
