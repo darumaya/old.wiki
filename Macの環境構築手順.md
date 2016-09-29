@@ -63,7 +63,8 @@ https://www.jetbrains.com/webstorm/
 
 ### 2.1. ディレクトリを作成する。
 
-ターミナルを起動し、
+- ターミナルを起動し、darumaya-gofuku.github.io リポジトリを保存するためのディレクトリを作成する。
+
 ```sh
 $ cd ~
 $ mkdir GitHub
@@ -74,11 +75,11 @@ $ cd darumaya
 
 ### 2.2. GitHub Desktopを起動する。
 
-https://github.com/darumaya/darumaya.github.io にアクセスし、Clone in Desktop ボタンをクリックする。
+- https://github.com/darumaya/darumaya.github.io にアクセスし、Clone in Desktop ボタンをクリックする。
 
 ### 2.3. 名前をつけてCloneする。
 
-Clone As: には darumaya.github.io と入力する。
+- Clone As: に darumaya.github.io と入力されているのを確認して、Cloneを実行する。
 
 ## 3. レポジトリの環境構築
 
