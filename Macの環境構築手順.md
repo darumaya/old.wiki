@@ -2,7 +2,7 @@
 
 - macOSをクリーンインストールする。
 
-## 1. Mac全体の観光構築
+## 1. Mac全体の環境構築
 
 ### 1.1. Xcode Command Line Toolsをインストールする。
 
