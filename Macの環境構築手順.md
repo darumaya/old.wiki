@@ -80,6 +80,7 @@ $ cd darumaya
 ### 2.3. 名前をつけてCloneする。
 
 - Clone As: に darumaya.github.io と入力されているのを確認して、Cloneを実行する。
+- 2018/3/25 OSがHigh Sierraになったせいか、HDDスリープが働いてDLがコケる場合がある。その場合、システム環境設定→省エネルギーからHDDスリープを解除して再Cloneする
 
 ## 3. レポジトリの環境構築
 
